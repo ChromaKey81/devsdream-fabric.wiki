@@ -35,17 +35,17 @@ Upgraded version of `/effect` which has options to set the icon displaying or th
 
 `/dreamexecute ...`
 * `... {vanilla arguments} -> dreamexecute`
-* `... store ({vanilla arguments} | player <player> ...)`
-* * `... item <slot> <path> (int | float | short | long | double | byte) <scale>` - like `execute store result data`, but for a player's item. note this means the path is for a tag within the item's NBT, not the player's (don't do `SelectedItem.tag.<your target>`, for example)
-* * `... motion (x | y | z)` - store value into one of the player's motion values
-* * `... health` - store into the player's health
-* * `... food` - store into player's hunger bar level
-* * `... saturation` - store into player's saturation value
-* * `... exhaustion` - store into player's exhaustion
-* * `... air` - you get the idea
-* * `... fire` - store into player's time on fire, in ticks
-* * `... freeze` - store into player's time frozen, in ticks
-* * `... effect <effect> (duration | amplifier)` - stores into the duration or amplifier of the specified effect's instance on the player
+* `... store ({vanilla arguments} -> dreamexecute | player <player> ...)`
+* * `... item <slot> <path> (int | float | short | long | double | byte) <scale> -> dreamexecute` - like `execute store result data`, but for a player's item. note this means the path is for a tag within the item's NBT, not the player's (don't do `SelectedItem.tag.<your target>`, for example)
+* * `... motion (x | y | z) -> dreamexecute` - store value into one of the player's motion values
+* * `... health -> dreamexecute` - store into the player's health
+* * `... food -> dreamexecute` - store into player's hunger bar level
+* * `... saturation -> dreamexecute` - store into player's saturation value
+* * `... exhaustion -> dreamexecute` - store into player's exhaustion
+* * `... air -> dreamexecute` - you get the idea
+* * `... fire -> dreamexecute` - store into player's time on fire, in ticks
+* * `... freeze -> dreamexecute` - store into player's time frozen, in ticks
+* * `... effect <effect> (duration | amplifier) -> dreamexecute` - stores into the duration or amplifier of the specified effect's instance on the player
 
 
 `/exhaust <targets> <amount>`
